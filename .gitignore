@@ -16,6 +16,3 @@ apt.txt
 **/*.rpm
 **/*.AppImage
 
-# Yarn Related 
-# Yarn (Berry)
-yarn.lock
