@@ -110,8 +110,6 @@ many of the post install "out of the box" tasks that I always perform anyway.
 
 ### Ubuntu related support
 
-<!-- markdownlint-disable MD013 -->
-
 | Distro base | Support                    |
 | ----------- | -------------------------- |
 | Ubuntu      | 22.04, 24.04, 26.04, 26.10 |
@@ -154,7 +152,6 @@ Thanks guys.
 ## Choice to remove Snap support and code
 
 - Resources:
-
     - [Alan Pope Blog](https://popey.com/blog/2024/03/exodus-wallet-part-three/)
     - [Canonical Keeps Shipping Malware Snaps - Brodie Robertson](https://www.youtube.com/watch?v=kzB6fHL_2Pg)
     - [Snapcraft Forum, with Alan Pope remarks](https://forum.snapcraft.io/t/stop-the-line/39357/11?u=popey)
@@ -167,7 +164,6 @@ Thanks guys.
   involving the KDE store ...
   The KDE team is already handling that much better
   (only time will tell, long term, if they act on the issue)
-
     - Here is a response from one member (if i understand correctly) of the KDE team,
       talking about the KDE Store "issue"
       [Trusting content on the KDE Store](https://blog.davidedmundson.co.uk/blog/kde-store-content/)

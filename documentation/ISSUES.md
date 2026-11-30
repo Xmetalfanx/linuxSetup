@@ -14,7 +14,7 @@
 
 ### AM/Appman
 
-- Whether selecting AM (system-wide) or appman, when you actually run
+- Whether selecting AM (system-wide) or Appman, when you actually run
   appman or am, things do not work and you get stuck in a loop of am/
   appman asking for your user password over and over.
 
@@ -33,9 +33,9 @@ if it makes better sense to change this later, I am open to the idea.
 
 ### Theming section
 
-- Much of the theming I have included are ment for GTK desktops, and at least not
+- Much of the theming I have included are meant for GTK desktops, and at least not
   Plasma. I have not tested what may appear or not on LXQT which is .. QT too,
-  along with Plasma.  
+  along with Plasma.
   If you install this theming and are on Plasma, but do not see any of the themes,
   that is not a bug.
 
@@ -85,7 +85,7 @@ This is bad git etiquette, I know
 
 #### On some distros results in gtk4 related issues
 
-On some distros I have seen errors but it works without issues on others.  
+On some distros I have seen errors but it works without issues on others.
 One that comes to mind is OpenSUSE Leap 15.5 which is End of Life, December 2024.
 I have not figured out how to get this appimage working without gtk4 issues,
 though a fresh install of OpenSUSE Leap 15.6, the AppImage "works out of the box"
