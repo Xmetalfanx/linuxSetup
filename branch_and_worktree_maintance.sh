@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 
 function user_prompt() {
-	read -r -p "Press [Enter] to continue "
+    read -r -p "Press [Enter] to continue "
 }
 
 ####################################################
 # Worktree related
 
-function git_create_worktree(){
+function git_create_worktree() {
     git_name="${1}"
 
     echo -e "Creating worktree for $git_name"
@@ -67,8 +67,8 @@ function main() {
     read -r -p "Create or Delete branch and worktree? (C/D): " git_prompt
 
     case ${git_prompt} in
-      C|c) create_branch_and_worktree "${git_name}" ;;
-      D|d) delete_branch_and_worktree "${git_name}" ;;
+        C | c) create_branch_and_worktree "${git_name}" ;;
+        D | d) delete_branch_and_worktree "${git_name}" ;;
     esac
 }
 
